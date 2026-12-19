@@ -1,0 +1,20 @@
+# Secrets and local state — never commit these
+.env
+*.env
+
+# Poller runtime state (queue, logs, inbox/outbox)
+poller-state.json
+queue.jsonl
+queue-done.jsonl
+queue-claim.jsonl
+poller.log
+poller.out
+inbox/
+outbox/
+data/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
